@@ -2,6 +2,24 @@
 
 Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 
+## New in 1.7.0
+
+1.7.0 moves the FM-1's hardware layer to [felucca-bsp](https://github.com/hugelton/felucca-bsp) and brings in fixes from the community. Saved projects, presets and samples open as before, and the engines sound the same.
+
+- **Back to the official firmware with M-VAVE's own updater** (Discussion #274): Felucca no longer refuses M-VAVE's V15 package. ⚠ Going back to V15 can erase some of Felucca's saved data (projects, the FM6 voice bank). The web installer's **Return to official V15** backs everything up first; use it if you want to keep your work.
+- **TRS MIDI clock under heavy CC input** (#258, fgunited): incoming TRS MIDI is timestamped while audio renders, so a long render no longer bunches the clock.
+- **External MIDI clock drift** (#269, fgunited): the sequencers and the arpeggiator no longer drift from a long-running external clock.
+- **TRS MIDI input** (#264, ordenador): the UART is read only on real receive events, with no stale counts.
+- **Signed DSP arithmetic and FM6 phase wrapping** (#265, ordenador): undefined behaviour removed, with the output bit for bit the same.
+- **Fixes** (#281, #282, fenderberg): a divide by zero when BPM was briefly 0, and the stress test now builds on Linux.
+- **Under the hood:** the hardware layer comes from felucca-bsp (the submodule `firmware/bsp`, MPL-2.0); the second core is Melodee's implementation (keremimo), and MENU > SYSTEM > 2ND CORE is still BETA and OFF by default. PHASE has moved to [Felucca-Engines](https://github.com/hugelton/Felucca-Engines) (MIT). The Hügelton Sample Pack is CC0 1.0. Clone with `git clone --recurse-submodules`.
+
+## New in 1.6.1
+
+- **MENU > LARGE keeps one size per knob** (#251).
+- **MENU > SYSTEM > 2ND CORE** (BETA, OFF by default): the second core renders some of the parts, from the next power-on.
+- The five engines ANALOG, LOFI, TRIO, WHEEL and NOISE moved to [Felucca-Engines](https://github.com/hugelton/Felucca-Engines) (MIT); the sound is the same.
+
 ## New in 1.6
 
 1.6 is the release after 1.5.1 (1.5.5 and 1.5.6 were never released): everything below is new since 1.5.1. "OCT− held +
