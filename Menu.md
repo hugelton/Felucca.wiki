@@ -4,9 +4,9 @@ Hold **HOME** for the menu, in five tabs: **DISPLAY** (COLOR, STYLE, LARGE, ANIM
 **CONTROL** (HOLD, KNOB ACCEL, FX LATCH, BPM LOCK, SCALE LEDS, STEP PREVIEW, CHORD ENTRY, SELECT), **AUDIO** (SPEAKER EQ,
 USB LEVEL, CLICK, CLICK LEVEL, COUNT-IN, TUNE), **MIDI** (MIDI IN, T1–T4 CHANNEL, AUTO SELECT, SCREEN WAKE, LEARN CLEAR)
 and **SYSTEM** (USB SERIAL,
-RESTORE LAST, HELP, HARDWARE CALIBRATION, INFO, ABOUT).
+RESTORE LAST, HELP, 2ND CORE, CLEAR ALL, CALIBRATION, INFO, ABOUT).
 ALGORITHM moves between the tabs and PRESETS through the rows of one; any of KNOB 1–4, or OCT+ / OCT−,
-changes the value (OCT+ opens HARDWARE CALIBRATION, INFO and ABOUT); press HOME to close the menu. Every new
+changes the value (OCT+ opens CALIBRATION, INFO and ABOUT); press HOME to close the menu. Every new
 setting defaults to the earlier behaviour. The web editor's Settings tab reads and changes them too, saved the same
 way as from the menu, in the same tabs.
 
@@ -71,7 +71,8 @@ way as from the menu, in the same tabs.
   1–4 until changed (dim while MIDI IN is something else). The project's too
 - **AUTO SELECT:** OFF (default) or ON: a MIDI note into another track makes it the selected one
 - **SCREEN WAKE:** +MIDI (default) or PANEL: whether MIDI notes keep the screen on and wake it (SCREEN OFF)
-- **LEARN CLEAR:** how many CCs MIDI LEARN has set (NONE, 1 CC … 16 CC); OCT+ clears them all
+- **LEARN CLEAR:** how many CCs MIDI LEARN has set (NONE, 1 CC … 16 CC); OCT+ asks, then OCT+ again clears them all
+  (OCT− keeps them). This cannot be undone
 - **USB SERIAL:** ON or OFF, applied when the menu closes (the FM-1 reconnects). OFF leaves out the
   serial console, a developer tool, so the FM-1 is a plain audio + MIDI device; this lets macOS 13–15
   see its USB audio input. MIDI, the editor and the installer work either way
@@ -81,4 +82,8 @@ way as from the menu, in the same tabs.
   power-on sounds
 - **HELP:** OFF (default) or ON: a short hint in the footer for about 2 s when a page opens, and under a quick
   layer's map while it shows
-- **HARDWARE CALIBRATION**, **INFO** (the version, the USB link and the CPU load) and **ABOUT**
+- **CLEAR ALL** (1.8): OCT+ asks, then OCT+ again starts a new project (OCT− keeps the music). Every track gets its
+  power-on sound, with no steps and no automation; the song order and the project's values go back to their defaults.
+  Saved projects, user presets, samples, settings and MIDI LEARN stay. This cannot be undone: save first what you want
+  to keep
+- **CALIBRATION**, **INFO** (the version, the USB link and the CPU load) and **ABOUT**

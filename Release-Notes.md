@@ -2,6 +2,19 @@
 
 Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 
+## New in 1.8.0
+
+1.8.0 adds a way to start over, makes undo cover the steps you edit by hand, adds aftertouch, and fixes FM6 operators that use AMS. Saved projects, presets and samples open as before.
+
+- **CLEAR ALL** (#266, wojciechsura): MENU > SYSTEM > CLEAR ALL starts a new project, every track on its power-on sound, the steps, the automation and the song order cleared. It asks first. Saved projects, user presets, samples, settings and MIDI LEARN stay.
+- **FM6 operators with AMS** (#304, hellsend): an operator whose AMS is not 0 went silent or full scale, even with AMD at 0. It now follows the LFO as it should. The factory voices all have AMS 0 and sound the same.
+- **AFTERTOUCH** (EDIT > VOICE 3, off by default): AT, ATDST and ATAMT route the keys' pressure (F3 to C5 only) or MIDI channel pressure to a destination, and send it to MIDI OUT.
+- **Undo for the steps you edit by hand**: on SEQ > STEP, NOTE, TIME, FLAG, step entry, drum hits and EDIT (clear step) are undone by holding SAVE. The message says what came back (`UNDO/REDO T1 STEPS`, `SOUND`, `AUTO`).
+- **PROJECT LOAD asks over unsaved changes**; LEARN CLEAR asks; the clear dialogs say the automation goes too; INIT names the track; DELETE SECTION names the section.
+- **PLAY stops from the menu and from a dialog**; with CLK on USB or TRS and no clock, `NO CLOCK` is shown.
+- **Smaller things:** six-letter value names, PROJECT's SLOT as A–D, longer messages stay longer, HELP matches the cards, the battery is green on USB power, GREY and MONO keep their red and blue.
+- **Under the hood:** a desktop build with SDL2 (beta, source only) in `platforms/linux`; the ADPCM engine (#172, ugotworms) in the source, off by default.
+
 ## New in 1.7.0
 
 1.7.0 moves the FM-1's hardware layer to [felucca-bsp](https://github.com/hugelton/felucca-bsp) and brings in fixes from the community. Saved projects, presets and samples open as before, and the engines sound the same.
