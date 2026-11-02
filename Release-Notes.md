@@ -2,6 +2,21 @@
 
 Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 
+## 1.9.0 (beta)
+
+1.9.0 is a beta: 1.8.1 stays the stable release, and the web installer installs 1.8.1. Get 1.9.0 from its [release page](https://github.com/hugelton/Felucca/releases/tag/v1.9.0) and install it with `tools/fm1_install.py`; back up first. Saved projects, presets and samples open as before, and every sound plays as in 1.8.1.
+
+- **Plugin engines**: sound engines that anyone can make and share, installed without building a firmware. The FM-1 has two plugin slots outside the firmware (a firmware update keeps them). A plugin is listed on the ENG knob after Felucca's engines, or takes the place of one of them. Install from the web editor (LIBRARY > PLUGINS) or with `tools/fm1_plugin.py`.
+- **Projects keep each track's plugin**: opened where the plugin is missing, the track plays a sine and says NO PLUGIN, and keeps its plugin for the next save. Firmware before 1.9 does not open a project with a track on a plugin engine of its own.
+- **Safety**: a crash inside a plugin starts the next power-on without plugins. With a plugin installed, MENU > SYSTEM > 2ND CORE (beta) stays off.
+- **Licence**: plugins may use any licence (LICENSING.md, "Plugin engines"). The interface and its tools are MIT, in [Felucca-Engines](https://github.com/hugelton/Felucca-Engines), with a guide and an example engine, FOLD.
+- **Beyond the FM-1**: every other platform builds on one host layer (`platforms/host`); the desktop build is now `platforms/sdl`, the browser build `platforms/web`, and a libretro core is in `platforms/libretro` (beta, source only). The desktop builds load plugins from a folder. Try 1.9.0 in the browser from the installer's "next version" link.
+
+## New in 1.8.1
+
+- **The web installer installs this release** (#318, planist79): it still gave 1.7.0 after 1.8.0 came out.
+- **FM6's name in the footer** (#309, aspromise): on a voice bank slot (B1 to B32) the footer now shows the bank voice's own name. Only the name on the screen changes.
+
 ## New in 1.8.0
 
 1.8.0 adds a way to start over, makes undo cover the steps you edit by hand, adds aftertouch, and fixes FM6 operators that use AMS. Saved projects, presets and samples open as before.
