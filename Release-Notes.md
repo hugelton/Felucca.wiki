@@ -2,15 +2,12 @@
 
 Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 
-## 1.9.0 (beta)
+## New in 1.8.2
 
-1.9.0 is a beta: 1.8.1 stays the stable release, and the web installer installs 1.8.1. Get 1.9.0 from its [release page](https://github.com/hugelton/Felucca/releases/tag/v1.9.0) and install it with `tools/fm1_install.py`; back up first. Saved projects, presets and samples open as before, and every sound plays as in 1.8.1.
+- **Newer FM-1 units** (#320, #319): units with the UC25HQ80 flash chip (JEDEC ID 0xB36014) are recognised, so settings and projects are saved across power-off and updates start.
+- **If your FM-1 has the newer chip and runs 1.8.1 or earlier**: those versions cannot start an update on it (the installer stops after 0 requests). Put the official V15 back through the chip's own update mode first (on 1.8.1, hold OCT− and OCT+ for 5 seconds; then a tool such as M-Flasher), then install 1.8.2 with the web installer. See the [1.8.2 release](https://github.com/hugelton/Felucca/releases/tag/v1.8.2).
 
-- **Plugin engines**: sound engines that anyone can make and share, installed without building a firmware. The FM-1 has two plugin slots outside the firmware (a firmware update keeps them). A plugin is listed on the ENG knob after Felucca's engines, or takes the place of one of them. Install from the web editor (LIBRARY > PLUGINS) or with `tools/fm1_plugin.py`.
-- **Projects keep each track's plugin**: opened where the plugin is missing, the track plays a sine and says NO PLUGIN, and keeps its plugin for the next save. Firmware before 1.9 does not open a project with a track on a plugin engine of its own.
-- **Safety**: a crash inside a plugin starts the next power-on without plugins. With a plugin installed, MENU > SYSTEM > 2ND CORE (beta) stays off.
-- **Licence**: plugins may use any licence (LICENSING.md, "Plugin engines"). The interface and its tools are MIT, in [Felucca-Engines](https://github.com/hugelton/Felucca-Engines), with a guide and an example engine, FOLD.
-- **Beyond the FM-1**: every other platform builds on one host layer (`platforms/host`); the desktop build is now `platforms/sdl`, the browser build `platforms/web`, and a libretro core is in `platforms/libretro` (beta, source only). The desktop builds load plugins from a folder. Try 1.9.0 in the browser from the installer's "next version" link.
+1.9.0 was an experimental preview and has been withdrawn; 1.8.x is the stable line.
 
 ## New in 1.8.1
 
