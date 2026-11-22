@@ -2,6 +2,12 @@
 
 Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 
+## New in 1.8.3
+
+- **USB audio on macOS 13 to 15** (#67, #322): the FM-1 now shows up as a USB audio input there. The USB MIDI interface moves after the audio streaming interface, which those macOS versions need (dhilowitz).
+- **STEP REC during playback** (#256): on SEQ > STEP, hold SEQ and tap REC. The keys write the cursor step while the playhead keeps going; releasing all keys moves the cursor on one step. Hold SEQ and tap REC again for LIVE REC; a plain REC tap disarms (fgunited).
+- **TRIO click** (#321): a note that retriggers a voice still in its release no longer clicks; TRIO keeps its filter running, as ANALOG does.
+
 ## New in 1.8.2
 
 - **Newer FM-1 units** (#320, #319): units with the UC25HQ80 flash chip (JEDEC ID 0xB36014) are recognised, so settings and projects are saved across power-off and updates start.

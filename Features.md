@@ -9,7 +9,7 @@
   with **FILL** held, GLO + E4); a piano roll of the steps, where KNOB 3 sets a note's length (1.6: it follows the play position when the pattern is longer than one screen); a drum grid (white keys =
   steps, black keys = lanes); **SEQ > DETAIL**: the cursor step's chance, ratchet, nudge and velocity on the four
   knobs, drawn as lanes over the steps; automation: recording of knob moves per step (an automation icon marks the cards it
-  drives); live loop recording with overdub; step recording at the cursor (REC on SEQ > STEP while stopped), one
+  drives); live loop recording with overdub; step recording at the cursor (REC on SEQ > STEP while stopped, or SEQ + REC while playing), one
   chord at a time or note by note (MENU > CHORD ENTRY ADD); divisions listed by length, 4 bars to 1/32; loading a
   sound never touches your patterns
 - **Timing:** live recording keeps when you played each note, as a per-step **NUDGE** (1/16 of a step, half a step
