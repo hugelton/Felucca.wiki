@@ -31,7 +31,7 @@ Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 - **PROJECT LOAD asks over unsaved changes**; LEARN CLEAR asks; the clear dialogs say the automation goes too; INIT names the track; DELETE SECTION names the section.
 - **PLAY stops from the menu and from a dialog**; with CLK on USB or TRS and no clock, `NO CLOCK` is shown.
 - **Smaller things:** six-letter value names, PROJECT's SLOT as A–D, longer messages stay longer, HELP matches the cards, the battery is green on USB power, GREY and MONO keep their red and blue.
-- **Beyond the FM-1:** a desktop build with SDL2 (beta, source only) in `platforms/linux`, run on macOS so far. A port to the M5Stack CoreS3 runs on the device and is not published yet. A board for the M-VAVE SMK-37 is proposed ([felucca-bsp#13](https://github.com/hugelton/felucca-bsp/issues/13)), untested. Linux-based instruments: see [[FAQ]].
+- **Beyond the FM-1:** a desktop build with SDL2 (beta, source only) in `platforms/linux`, run on macOS so far. (Since 1.8.2 it is no longer in the main branch; the ports to other platforms are kept on the [research/platforms](https://github.com/hugelton/Felucca/tree/research/platforms) branch, with no support: see [[FAQ]].)
 - **Under the hood:** the ADPCM engine (#172, ugotworms) in the source, off by default.
 
 ## New in 1.7.0
