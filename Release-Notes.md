@@ -2,6 +2,11 @@
 
 Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 
+## New in 1.8.4
+
+- **Screen on newer FM-1 units** (#339, #338, #334): some newer units showed washed-out colours, no reds or a blank screen. Felucca now sends the panel's full setup after the reset, the values the FM-1's own firmware uses. Earlier units look as before (foomatic, zvenson).
+- **Engines**: LOFI's tone filter no longer overflows when WAVE changes under a sounding note (Paul Walsh); ANALOG builds cleanly with -Wshadow. The sound is bit-identical.
+
 ## New in 1.8.3
 
 - **USB audio on macOS 13 to 15** (#67, #322): the FM-1 now shows up as a USB audio input there. The USB MIDI interface moves after the audio streaming interface, which those macOS versions need (dhilowitz).
