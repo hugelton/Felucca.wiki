@@ -2,6 +2,10 @@
 
 Newest first. Upgrading from 1.1.5.x: see [[Upgrading-from-1.1.5]].
 
+## New in 1.8.6
+
+- **User Bank names in projects** (#357): a project now keeps the name of the User Bank sound on each track. For projects saved before 1.8.6, load the sound from the User Bank again and save the project once.
+
 ## New in 1.8.4
 
 - **Screen on newer FM-1 units** (#339, #338, #334): some newer units showed washed-out colours, no reds or a blank screen. Felucca now sends the panel's full setup after the reset, the values the FM-1's own firmware uses. Earlier units look as before (foomatic, zvenson).
